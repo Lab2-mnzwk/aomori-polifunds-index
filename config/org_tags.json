@@ -1,0 +1,529 @@
+{
+  "_meta": {
+    "description": "青森県選挙管理委員会の公式Excelには含まれない検索補助情報（地域・選挙区タグ、同一公職者グループID、検索用よみ・別表記）を管理する外部辞書。",
+    "note": "収支数値・法定区分・公職の種類・政党名（政党の支部のみ）・訂正履歴は公式Excelおよび公式HTMLから自動抽出します。本辞書の全項目は一次資料で確認したうえで出典URL・確認日を記載し、未確認団体は推測せず地域未設定とします。",
+    "verifiedAt": "2026-12-08",
+    "referenceSources": {
+      "prefAssemblyDirectory": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin-senkyoku.html",
+      "prefAssemblyDistricts": "https://www.pref.aomori.lg.jp/soshiki/senkan/senkyoku.html",
+      "houseOfRepsDistricts": "https://www.pref.aomori.lg.jp/soshiki/senkan/suugiin_kuwariH29.html",
+      "sangiin2025Result": "https://www.pref.aomori.lg.jp/soshiki/senkan/sangiin_r07_00.html",
+      "pastElectionsArchive": "https://www.pref.aomori.lg.jp/soshiki/senkan/kakosenkyo.html",
+      "hirosakiCity": "https://www.city.hirosaki.aomori.jp/"
+    },
+    "regions": [
+      { "key": "東青", "label": "東青（青森市等）" },
+      { "key": "中南", "label": "中南（弘前市等）" },
+      { "key": "西北", "label": "西北（五所川原市等）" },
+      { "key": "上北", "label": "上北（十和田・三沢・上北郡）" },
+      { "key": "下北", "label": "下北（むつ市等）" },
+      { "key": "三八", "label": "三八（八戸市・三戸郡）" },
+      { "key": "全県", "label": "全県（県連・参院・知事等）" }
+    ]
+  },
+  "persons": {
+    "okada-hanako": {
+      "name": "岡田 華子",
+      "aliases": ["岡田はなこ", "おかだはなこ"]
+    },
+    "kimura-jiro": {
+      "name": "木村 次郎",
+      "aliases": ["きむらじろう"]
+    },
+    "fukushi-masumi": {
+      "name": "福士 珠美",
+      "aliases": ["ふくしますみ", "福士ますみ"]
+    },
+    "takisawa-motome": {
+      "name": "滝沢 求",
+      "aliases": ["たきさわもとめ", "滝沢もとめ"]
+    },
+    "sakurada-hiroshi": {
+      "name": "櫻田 宏",
+      "aliases": ["桜田ひろし", "桜田宏", "さくらだひろし"]
+    },
+    "takahashi-shuichi": {
+      "name": "高橋 修一",
+      "aliases": ["たかはししゅういち"]
+    },
+    "yamaya-kiyofumi": {
+      "name": "山谷 清文",
+      "aliases": ["やまやきよふみ"]
+    },
+    "ibuki-shinichi": {
+      "name": "伊吹 信一",
+      "aliases": ["いぶきしんいち"]
+    },
+    "ebisawa-masakatsu": {
+      "name": "蛯沢 正勝",
+      "aliases": ["えびさわまさかつ"]
+    },
+    "osaki-mitsuaki": {
+      "name": "大崎 光明",
+      "aliases": ["おおさきみつあき", "おおさき光明"]
+    },
+    "takahata-noriko": {
+      "name": "高畑 紀子",
+      "aliases": ["たかはたのりこ"]
+    },
+    "kawamura-satoru": {
+      "name": "川村 悟",
+      "aliases": ["かわむらさとる"]
+    },
+    "goto-seian": {
+      "name": "後藤 美穂子",
+      "aliases": ["後藤清安", "後藤せいあん", "ごとうせいあん", "ごとうみほこ"],
+      "note": "青森県議会公式名簿上の活動名「後藤 清安（ごとう せいあん）」、政治資金収支報告書届出者氏名「後藤 美穂子」（同一人物・青森市選挙区）。",
+      "sourceUrl": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin_gotou-seian.html",
+      "verifiedAt": "2026-12-08"
+    },
+    "shikanai-hiroshi": {
+      "name": "鹿内 博",
+      "aliases": ["しかないひろし", "鹿内ひろし"]
+    },
+    "shibutani-tetsukazu": {
+      "name": "渋谷 哲一",
+      "aliases": ["しぶたにてつかず", "渋谷てつかず"]
+    },
+    "naraoka-hiroshi": {
+      "name": "奈良岡 央",
+      "aliases": ["ならおかひろし"]
+    },
+    "kimyo-kazuhito": {
+      "name": "木明 和人",
+      "aliases": ["きみょうかずひと"]
+    },
+    "terada-tatsuya": {
+      "name": "寺田 達也",
+      "aliases": ["てらだたつや"]
+    },
+    "tanaka-junzo": {
+      "name": "田中 順造",
+      "aliases": ["たなかじゅんぞう"]
+    },
+    "tanabu-sadao": {
+      "name": "田名部 定男",
+      "aliases": ["たなぶさだお"]
+    },
+    "natsusaka-osamu": {
+      "name": "夏坂 修",
+      "aliases": ["なつさかおさむ"]
+    },
+    "kon-hiroshi": {
+      "name": "今 博",
+      "aliases": ["こんひろし"]
+    },
+    "saito-naohito": {
+      "name": "齊藤 直飛人",
+      "aliases": ["斉藤直飛人", "さいとうなおひと", "追風海", "はやてうみ"]
+    },
+    "harako-hideo": {
+      "name": "原子 秀夫",
+      "aliases": ["はらこひでお"]
+    },
+    "natsubori-koichi": {
+      "name": "夏堀 浩一",
+      "aliases": ["なつぼりこういち"]
+    },
+    "kikuchi-kentaro": {
+      "name": "菊池 憲太郎",
+      "aliases": ["きくちけんたろう"]
+    },
+    "moriuchi-noboru": {
+      "name": "森内 之保留",
+      "aliases": ["もりうちのぼる", "森内のぼる"]
+    },
+    "ichinohe-fumio": {
+      "name": "一戸 富美雄",
+      "aliases": ["いちのへふみお"]
+    },
+    "yamada-tomo": {
+      "name": "山田 知",
+      "aliases": ["やまだとも"]
+    },
+    "kudo-yuhei": {
+      "name": "工藤 悠平",
+      "aliases": ["くどうゆうへい"]
+    },
+    "kushibiki-yukiko": {
+      "name": "櫛引 ユキ子",
+      "aliases": ["くしびきゆきこ"]
+    },
+    "tanikawa-masato": {
+      "name": "谷川 政人",
+      "aliases": ["たにかわまさと"]
+    }
+  },
+  "organizations": {
+    "自由民主党青森県第三選挙区支部": {
+      "id": "jimin-aomori-3rd-district",
+      "kana": "じゆうみんしゅとうあおもりけんだいさんせんきょくしぶ",
+      "regions": ["中南", "西北"],
+      "areaTags": ["青森第3区"],
+      "personId": "kimura-jiro",
+      "searchAliases": ["自民党", "青森3区"],
+      "sourceUrl": "https://www.pref.aomori.lg.jp/soshiki/senkan/suugiin_kuwariH29.html",
+      "verifiedAt": "2026-12-08"
+    },
+    "自由民主党弘前市支部": {
+      "id": "jimin-hirosaki-branch",
+      "kana": "じゆうみんしゅとうひろさきししぶ",
+      "regions": ["中南"],
+      "areaTags": ["弘前市"],
+      "personId": null,
+      "searchAliases": ["自民党", "弘前"],
+      "sourceUrl": "https://www.pref.aomori.lg.jp/soshiki/senkan/07_jiyuuminsyutou.html",
+      "verifiedAt": "2026-12-08"
+    },
+    "日本共産党津軽地区委員会": {
+      "id": "jcp-tsugaru-district",
+      "kana": "にほんきょうさんとうつがるちくいいんかい",
+      "regions": ["中南", "西北"],
+      "areaTags": ["津軽地区"],
+      "personId": null,
+      "searchAliases": ["共産党", "津軽"],
+      "sourceUrl": "https://www.pref.aomori.lg.jp/soshiki/senkan/07_nihonkyosanto.html",
+      "verifiedAt": "2026-12-08"
+    },
+    "立憲民主党青森県第３区総支部": {
+      "id": "cdp-aomori-3rd-district",
+      "kana": "りっけんみんしゅとうあおもりけんだいさんくそうしぶ",
+      "regions": ["中南", "西北"],
+      "areaTags": ["青森第3区"],
+      "personId": "okada-hanako",
+      "searchAliases": ["立憲", "青森3区"],
+      "sourceUrl": "https://www.pref.aomori.lg.jp/soshiki/senkan/suugiin_kuwariH29.html",
+      "verifiedAt": "2026-12-08"
+    },
+    "岡田はなこ後援会": {
+      "id": "okada-hanako-kouenkai",
+      "kana": "おかだはなここうえんかい",
+      "regions": ["中南", "西北"],
+      "areaTags": ["青森第3区"],
+      "personId": "okada-hanako",
+      "searchAliases": ["青森3区"],
+      "sourceUrl": "https://www.pref.aomori.lg.jp/soshiki/senkan/50shuugiin.html",
+      "verifiedAt": "2026-12-08"
+    },
+    "木村次郎後援会連合会": {
+      "id": "kimura-jiro-kouenkai-rengoukai",
+      "kana": "きむらじろうこうえんかいれんごうかい",
+      "regions": ["中南", "西北"],
+      "areaTags": ["青森第3区"],
+      "personId": "kimura-jiro",
+      "searchAliases": ["青森3区"],
+      "sourceUrl": "https://www.pref.aomori.lg.jp/soshiki/senkan/50shuugiin.html",
+      "verifiedAt": "2026-12-08"
+    },
+    "滝沢求後援会": {
+      "id": "kokkai-takisawamotome",
+      "kana": "たきさわもとめこうえんかい",
+      "regions": ["全県"],
+      "areaTags": ["全県（参院青森選挙区）"],
+      "personId": "takisawa-motome",
+      "searchAliases": ["参議院青森県選挙区"],
+      "sourceUrl": "https://www.pref.aomori.lg.jp/soshiki/senkan/sangiin_r07_00.html",
+      "verifiedAt": "2026-12-08"
+    },
+    "福士珠美後援会": {
+      "id": "kokkai-hukusimasumi",
+      "kana": "ふくしますみこうえんかい",
+      "regions": ["全県"],
+      "areaTags": ["全県（参院青森選挙区）"],
+      "personId": "fukushi-masumi",
+      "searchAliases": ["参議院青森県選挙区"],
+      "sourceUrl": "https://www.pref.aomori.lg.jp/soshiki/senkan/sangiin_r07_00.html",
+      "verifiedAt": "2026-12-08"
+    },
+    "青森県政治経済研究会（高橋修一）": {
+      "id": "shikin-aomori-seiji-keizai-takahashi",
+      "kana": "あおもりけんせいじけいざいけんきゅうかい",
+      "regions": ["東青"],
+      "areaTags": ["青森市選挙区"],
+      "personId": "takahashi-shuichi",
+      "searchAliases": ["青森市"],
+      "sourceUrl": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin-senkyoku.html",
+      "verifiedAt": "2026-12-08"
+    },
+    "新しい青森をつくる会": {
+      "id": "shikin-atarashii-aomori",
+      "kana": "あたらしいあおもりをつくるかい",
+      "regions": ["東青"],
+      "areaTags": ["青森市選挙区"],
+      "personId": "yamaya-kiyofumi",
+      "searchAliases": ["青森市"],
+      "sourceUrl": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin-senkyoku.html",
+      "verifiedAt": "2026-12-08"
+    },
+    "伊吹信一後援会": {
+      "id": "shikin-ibuki-shinichi",
+      "kana": "いぶきしんいちこうえんかい",
+      "regions": ["東青"],
+      "areaTags": ["青森市選挙区"],
+      "personId": "ibuki-shinichi",
+      "searchAliases": ["青森市"],
+      "sourceUrl": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin-senkyoku.html",
+      "verifiedAt": "2026-12-08"
+    },
+    "蛯沢正勝後援会": {
+      "id": "shikin-ebisawa-masakatsu",
+      "kana": "えびさわまさかつこうえんかい",
+      "regions": ["上北"],
+      "areaTags": ["上北郡選挙区"],
+      "personId": "ebisawa-masakatsu",
+      "searchAliases": ["上北郡", "東北町"],
+      "sourceUrl": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin-senkyoku.html",
+      "verifiedAt": "2026-12-08"
+    },
+    "おおさき光明と新次代を創る会": {
+      "id": "shikin-osaki-mitsuaki",
+      "kana": "おおさきみつあきとしんじだいをつくるかい",
+      "regions": ["三八"],
+      "areaTags": ["八戸市選挙区"],
+      "personId": "osaki-mitsuaki",
+      "searchAliases": ["八戸市"],
+      "sourceUrl": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin-senkyoku.html",
+      "verifiedAt": "2026-12-08"
+    },
+    "紀星会": {
+      "id": "kiseikai",
+      "kana": "きせいかい",
+      "regions": ["中南"],
+      "areaTags": ["弘前市"],
+      "personId": "sakurada-hiroshi",
+      "searchAliases": ["弘前市長"],
+      "sourceUrl": "https://www.city.hirosaki.aomori.jp/",
+      "verifiedAt": "2026-12-08"
+    },
+    "きりあの会": {
+      "id": "shikin-kiria-no-kai",
+      "kana": "きりあのかい",
+      "regions": ["三八"],
+      "areaTags": ["八戸市選挙区"],
+      "personId": "takahata-noriko",
+      "searchAliases": ["八戸市"],
+      "sourceUrl": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin-senkyoku.html",
+      "verifiedAt": "2026-12-08"
+    },
+    "悟空会": {
+      "id": "shikin-gokuukai",
+      "kana": "ごくうかい",
+      "regions": ["中南"],
+      "areaTags": ["弘前市選挙区"],
+      "personId": "kawamura-satoru",
+      "searchAliases": ["弘前市", "西目屋村"],
+      "sourceUrl": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin-senkyoku.html",
+      "verifiedAt": "2026-12-08"
+    },
+    "後藤せいあんと青いもりもりの森": {
+      "id": "shikin-goto-seian",
+      "kana": "ごとうせいあんとあおいもりもりのもり",
+      "regions": ["東青"],
+      "areaTags": ["青森市選挙区"],
+      "personId": "goto-seian",
+      "searchAliases": ["青森市"],
+      "sourceUrl": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin_gotou-seian.html",
+      "verifiedAt": "2026-12-08"
+    },
+    "鹿内ひろし後援会": {
+      "id": "shikin-shikanai-hiroshi",
+      "kana": "しかないひろしこうえんかい",
+      "regions": ["東青"],
+      "areaTags": ["青森市選挙区"],
+      "personId": "shikanai-hiroshi",
+      "searchAliases": ["青森市"],
+      "sourceUrl": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin-senkyoku.html",
+      "verifiedAt": "2026-12-08"
+    },
+    "渋谷てつかずサポートクラブ": {
+      "id": "shikin-shibutani-tetsukazu",
+      "kana": "しぶたにてつかずさぽーとくらぶ",
+      "regions": ["東青"],
+      "areaTags": ["青森市選挙区"],
+      "personId": "shibutani-tetsukazu",
+      "searchAliases": ["青森市"],
+      "sourceUrl": "https://www.pref.aomori.lg.jp/soshiki/senkan/kakosenkyo.html",
+      "verifiedAt": "2026-12-08"
+    },
+    "政経フォーラムＡＯＭＯＲＩ": {
+      "id": "shikin-seikei-forum-aomori",
+      "kana": "せいけいふぉーらむあおもり",
+      "regions": ["東青"],
+      "areaTags": ["青森市選挙区"],
+      "personId": "naraoka-hiroshi",
+      "searchAliases": ["青森市", "政経フォーラムAOMORI"],
+      "sourceUrl": "https://www.pref.aomori.lg.jp/soshiki/senkan/kakosenkyo.html",
+      "verifiedAt": "2026-12-08"
+    },
+    "清和会": {
+      "id": "shikin-seiwakai-kimyo",
+      "kana": "せいわかい",
+      "regions": ["上北"],
+      "areaTags": ["上北郡選挙区"],
+      "personId": "kimyo-kazuhito",
+      "searchAliases": ["上北郡"],
+      "sourceUrl": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin-senkyoku.html",
+      "verifiedAt": "2026-12-08"
+    },
+    "達美会": {
+      "id": "shikin-tatsumikai",
+      "kana": "たつみかい",
+      "regions": ["西北"],
+      "areaTags": ["五所川原市選挙区"],
+      "personId": "terada-tatsuya",
+      "searchAliases": ["五所川原市"],
+      "sourceUrl": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin-senkyoku.html",
+      "verifiedAt": "2026-12-08"
+    },
+    "田中順造政経懇話会": {
+      "id": "shikin-tanaka-junzo",
+      "kana": "たなかじゅんぞうせいけいこんわかい",
+      "regions": ["上北"],
+      "areaTags": ["十和田市選挙区"],
+      "personId": "tanaka-junzo",
+      "searchAliases": ["十和田市"],
+      "sourceUrl": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin-senkyoku.html",
+      "verifiedAt": "2026-12-08"
+    },
+    "定翔会": {
+      "id": "shikin-teishokai",
+      "kana": "ていしょうかい",
+      "regions": ["三八"],
+      "areaTags": ["八戸市選挙区"],
+      "personId": "tanabu-sadao",
+      "searchAliases": ["八戸市"],
+      "sourceUrl": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin-senkyoku.html",
+      "verifiedAt": "2026-12-08"
+    },
+    "夏坂修後援会": {
+      "id": "shikin-natsusaka-osamu",
+      "kana": "なつさかおさむこうえんかい",
+      "regions": ["三八"],
+      "areaTags": ["八戸市選挙区"],
+      "personId": "natsusaka-osamu",
+      "searchAliases": ["八戸市"],
+      "sourceUrl": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin-senkyoku.html",
+      "verifiedAt": "2026-12-08"
+    },
+    "博栄会": {
+      "id": "shikin-hakueikai",
+      "kana": "はくえいかい",
+      "regions": ["西北"],
+      "areaTags": ["五所川原市選挙区"],
+      "personId": "kon-hiroshi",
+      "searchAliases": ["五所川原市"],
+      "sourceUrl": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin-senkyoku.html",
+      "verifiedAt": "2026-12-08"
+    },
+    "追風海後援会": {
+      "id": "shikin-hayateumi",
+      "kana": "はやてうみこうえんかい",
+      "regions": ["西北"],
+      "areaTags": ["北津軽郡選挙区"],
+      "personId": "saito-naohito",
+      "searchAliases": ["北津軽郡", "板柳町", "鶴田町", "中泊町"],
+      "sourceUrl": "https://www.pref.aomori.lg.jp/soshiki/senkan/kakosenkyo.html",
+      "verifiedAt": "2026-12-08"
+    },
+    "原子秀夫後援会": {
+      "id": "shikin-harako-hideo",
+      "kana": "はらこひでおこうえんかい",
+      "regions": ["上北"],
+      "areaTags": ["上北郡選挙区"],
+      "personId": "harako-hideo",
+      "searchAliases": ["上北郡", "七戸町"],
+      "sourceUrl": "https://www.pref.aomori.lg.jp/soshiki/senkan/kakosenkyo.html",
+      "verifiedAt": "2026-12-08"
+    },
+    "芙蓉会": {
+      "id": "shikin-fuyokai",
+      "kana": "ふようかい",
+      "regions": ["三八"],
+      "areaTags": ["三戸郡選挙区"],
+      "personId": "natsubori-koichi",
+      "searchAliases": ["三戸郡", "南部町"],
+      "sourceUrl": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin-senkyoku.html",
+      "verifiedAt": "2026-12-08"
+    },
+    "むつ下北政経文化研究会": {
+      "id": "shikin-mutsu-shimokita-seikei",
+      "kana": "むつしもきたせいけいぶんかけんきゅうかい",
+      "regions": ["下北"],
+      "areaTags": ["むつ市選挙区"],
+      "personId": "kikuchi-kentaro",
+      "searchAliases": ["むつ市", "下北"],
+      "sourceUrl": "https://www.pref.aomori.lg.jp/soshiki/senkan/kakosenkyo.html",
+      "verifiedAt": "2026-12-08"
+    },
+    "森内のぼる政経研究会": {
+      "id": "shikin-moriuchi-noboru",
+      "kana": "もりうちのぼるせいけいけんきゅうかい",
+      "regions": ["東青"],
+      "areaTags": ["青森市選挙区"],
+      "personId": "moriuchi-noboru",
+      "searchAliases": ["青森市"],
+      "sourceUrl": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin-senkyoku.html",
+      "verifiedAt": "2026-12-08"
+    },
+    "雄志会": {
+      "id": "shikin-yushikai",
+      "kana": "ゆうしかい",
+      "regions": ["東青"],
+      "areaTags": ["青森市選挙区"],
+      "personId": "ichinohe-fumio",
+      "searchAliases": ["青森市"],
+      "sourceUrl": "https://www.pref.aomori.lg.jp/soshiki/senkan/kakosenkyo.html",
+      "verifiedAt": "2026-12-08"
+    },
+    "友知会": {
+      "id": "shikin-yuchikai",
+      "kana": "ゆうちかい",
+      "regions": ["三八"],
+      "areaTags": ["八戸市選挙区"],
+      "personId": "yamada-tomo",
+      "searchAliases": ["八戸市"],
+      "sourceUrl": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin-senkyoku.html",
+      "verifiedAt": "2026-12-08"
+    },
+    "悠平の会": {
+      "id": "shikin-yuhei-no-kai",
+      "kana": "ゆうへいのかい",
+      "regions": ["三八"],
+      "areaTags": ["八戸市選挙区"],
+      "personId": "kudo-yuhei",
+      "searchAliases": ["八戸市"],
+      "sourceUrl": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin-senkyoku.html",
+      "verifiedAt": "2026-12-08"
+    },
+    "ゆきの会": {
+      "id": "shikin-yuki-no-kai",
+      "kana": "ゆきのかい",
+      "regions": ["西北"],
+      "areaTags": ["五所川原市選挙区"],
+      "personId": "kushibiki-yukiko",
+      "searchAliases": ["五所川原市"],
+      "sourceUrl": "https://www.pref.aomori.lg.jp/soshiki/senkan/kakosenkyo.html",
+      "verifiedAt": "2026-12-08"
+    },
+    "頼政会": {
+      "id": "shikin-raiseikai",
+      "kana": "らいせいかい",
+      "regions": ["中南"],
+      "areaTags": ["弘前市選挙区"],
+      "personId": "tanikawa-masato",
+      "searchAliases": ["弘前市", "西目屋村"],
+      "sourceUrl": "https://www.pref.aomori.lg.jp/soshiki/senkan/kakosenkyo.html",
+      "verifiedAt": "2026-12-08"
+    },
+    "桜田ひろし後援会連合会": {
+      "id": "sakurada-hiroshi-kouenkai-rengoukai",
+      "kana": "さくらだひろしこうえんかいれんごうかい",
+      "regions": ["中南"],
+      "areaTags": ["弘前市"],
+      "personId": "sakurada-hiroshi",
+      "searchAliases": ["弘前市長"],
+      "sourceUrl": "https://www.city.hirosaki.aomori.jp/",
+      "verifiedAt": "2026-12-08"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+# Local cache of official Excel / HTML files downloaded from pref.aomori.lg.jp
+cache/
+.env
+*.log
+node_modules/
+.DS_Store
+Thumbs.db
